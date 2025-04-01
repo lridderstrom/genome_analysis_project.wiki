@@ -10,3 +10,10 @@ time frame
 -attention to checkpoints
 - plan for long running times 
 data management plans 
+
+Files to .git ignore:
+
+raw files (fastq, fasta)
+result files (bam, sam)
+soft links
+annotation files 
