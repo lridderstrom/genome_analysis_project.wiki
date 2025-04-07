@@ -20,5 +20,9 @@ Run quality check on raw RNA data and pretrimmed DNA data:
 Bash command: Does analysis on all files named fastq.gz 
 [liri5181@s7 raw_data]$ fastqc *.fastq.gz
 
+created a file containing a summary of the analyses with MultiQC
+
+Bash command: $ multiqc . 
+
 
 
