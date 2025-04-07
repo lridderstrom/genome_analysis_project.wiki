@@ -24,5 +24,8 @@ created a file containing a summary of the analyses with MultiQC
 
 Bash command: $ multiqc . 
 
+Trimmed the RNA data with trimmomatic (see code folder)
+sbatch /home/liri5181/genome_analysis_project/code/trimming_rna_script.sh
+
 
 
