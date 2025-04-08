@@ -27,5 +27,11 @@ Bash command: $ multiqc .
 Trimmed the RNA data with trimmomatic (see code folder)
 sbatch /home/liri5181/genome_analysis_project/code/trimming_script.sh
 
+8/4
+Evaluated results from trimmed RNA data
+
+bash command: fastqc *_trimmed.fastq.gz
+ multiqc .
+
 
 
