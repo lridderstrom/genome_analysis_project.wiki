@@ -31,7 +31,8 @@ sbatch /home/liri5181/genome_analysis_project/code/trimming_script.sh
 Evaluated results from trimmed RNA data
 
 bash command: fastqc *_trimmed.fastq.gz
- multiqc .
+ 
+multiqc .
 
 
 
