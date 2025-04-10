@@ -37,6 +37,7 @@ multiqc .
 
 10/4 performed metagenome assembly
 [liri5181@rackham2 raw_data]$ sbatch /home/liri5181/genome_analysis_project/code/metagenome_assembly_code.sh
+Read length = 50-101 bases => k list = 45,65,85,105,125
 
 
 
