@@ -7,6 +7,7 @@
 7/4
 Add softlinks: 
 
+[liri5181@rackham2 raw_data]$ ln -s /proj/uppmax2025-3-3/Genome_Analysis/3_Thra                                                                                                     sh_2017/DNA_trimmed/SRR4342129_1.paired.trimmed.fastq.gz
 [liri5181@rackham2 raw_data]$ ln -s /proj/uppmax2025-3-3/Genome_Analysis/3_Thra                                                                                                     sh_2017/DNA_trimmed/SRR4342129_2.paired.trimmed.fastq.gz
 [liri5181@rackham2 raw_data]$ ln -s /proj/uppmax2025-3-3/Genome_Analysis/3_Thra                                                                                                     sh_2017/DNA_trimmed/SRR4342133_1.paired.trimmed.fastq.gz
 [liri5181@rackham2 raw_data]$ ln -s /proj/uppmax2025-3-3/Genome_Analysis/3_Thra                                                                                                     sh_2017/DNA_trimmed/SRR4342133_2.paired.trimmed.fastq.gz
