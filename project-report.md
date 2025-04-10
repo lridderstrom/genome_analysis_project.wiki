@@ -34,5 +34,9 @@ bash command: fastqc *_trimmed.fastq.gz
  
 multiqc .
 
+10/4 performed metagenome assembly
+[liri5181@rackham2 raw_data]$ sbatch /home/liri5181/genome_analysis_project/code/metagenome_assembly_code.sh
+
+
 
 
