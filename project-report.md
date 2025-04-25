@@ -43,7 +43,7 @@ Read length = 50-101 bases => k list = 45,65,85,105,125
 sbatch quast.sh
 
 25/4 performed mapping of DNA reads to metagenome 
-sbatch map_rna.sh
+sbatch map_dna.sh
 
 
 
