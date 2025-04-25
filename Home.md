@@ -17,3 +17,6 @@ raw files (fastq, fasta)
 result files (bam, sam)
 soft links
 annotation files 
+
+
+jgi_summarize_bam_contig_depths for when I run metabat in  the output files (put them after each other)
