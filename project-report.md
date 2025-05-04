@@ -51,6 +51,39 @@ sbatch binning.sh
 Rename bins from . to _:
 [liri5181@rackham2 bins_metabat]$ for f in bins.*.fa; do   newname=$(echo "$f" | sed 's/bins\./bin_/');   if [ "$f" != "$newname" ]; then     mv "$f" "$newname";   fi; done
 
+Create local database of checkm:
+
+[liri5181@rackham2 bins_metabat]$ cd
+[liri5181@rackham2 ~]$ cd genome_analysis_project/
+[liri5181@rackham2 genome_analysis_project]$ mkdir CheckM_data
+[liri5181@rackham2 genome_analysis_project]$ cd CheckM_data/
+[liri5181@rackham2 CheckM_data]$ module load bioinfo-tools CheckM/1.1.3
+pplacer/1.1.alpha19 : Several complimentary python scripts are available, do 'module help pplacer/1.1.alpha19' for more information
+To set up a CheckM data directory, see 'module help CheckM/1.1.3'
+[liri5181@rackham2 CheckM_data]$ mkdir 2015_01_16
+[liri5181@rackham2 CheckM_data]$ cd 2015_01_16/
+[liri5181@rackham2 2015_01_16]$ cd ..
+[liri5181@rackham2 CheckM_data]$ cp -av $CHECKM_DATA/checkm_data_2015_01_16.tar.gz .
+‘/sw/bioinfo/CheckM/data/checkm_data_2015_01_16.tar.gz’ -> ‘./checkm_data_2015_01_16.tar.gz’
+[liri5181@rackham2 CheckM_data]$ cd 2015_01_16/
+[liri5181@rackham2 2015_01_16]$ tar xzf ../checkm_data_2015_01_16.tar.gz
+[liri5181@rackham2 2015_01_16]$ checkm data setRoot $PWD
+It seems that the CheckM data folder has not been set yet or has been removed. Please run 'checkm data setRoot'.
+
+Path [/home/liri5181/.checkm] does not exist so I will attempt to create it
+Path [/home/liri5181/.checkm] has been created and you have permission to write to this folder.
+(re) creating manifest file (please be patient).
+[2025-05-04 12:43:42] INFO: CheckM v1.1.3
+[2025-05-04 12:43:42] INFO: checkm data setRoot /home/liri5181/genome_analysis_project/CheckM_data/2015_01_16
+[2025-05-04 12:43:42] INFO: [CheckM - data] Check for database updates. [setRoot]
+
+Path [/home/liri5181/genome_analysis_project/CheckM_data/2015_01_16] exists and you have permission to write to this folder.
+(re) creating manifest file (please be patient).
+
+Path [/home/liri5181/genome_analysis_project/CheckM_data/2015_01_16] exists and you have permission to write to this folder.
+(re) creating manifest file (please be patient).
+
+
 
 
 
