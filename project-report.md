@@ -45,6 +45,9 @@ sbatch quast.sh
 25/4 performed mapping of DNA reads to metagenome 
 sbatch map_dna.sh
 
+4/5 performed binning 
+sbatch binning.sh
+
 
 
 
