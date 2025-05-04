@@ -83,6 +83,9 @@ Path [/home/liri5181/genome_analysis_project/CheckM_data/2015_01_16] exists and 
 Path [/home/liri5181/genome_analysis_project/CheckM_data/2015_01_16] exists and you have permission to write to this folder.
 (re) creating manifest file (please be patient).
 
+Run checkM:
+sbatch CheckM_script.sh
+
 
 
 
