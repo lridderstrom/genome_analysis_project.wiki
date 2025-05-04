@@ -48,6 +48,10 @@ sbatch map_dna.sh
 4/5 performed binning 
 sbatch binning.sh
 
+Rename bins from . to _:
+[liri5181@rackham2 bins_metabat]$ for f in bins.*.fa; do   newname=$(echo "$f" | sed 's/bins\./bin_/');   if [ "$f" != "$newname" ]; then     mv "$f" "$newname";   fi; done
+
+
 
 
 
