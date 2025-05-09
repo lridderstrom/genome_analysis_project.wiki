@@ -86,6 +86,11 @@ Path [/home/liri5181/genome_analysis_project/CheckM_data/2015_01_16] exists and 
 Run checkM:
 sbatch CheckM_script.sh
 
+9/5 run prokka
+sbatch run_prokka.sh
+
+
+
 
 
 
