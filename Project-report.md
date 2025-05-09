@@ -18,3 +18,5 @@ CheckM
 Prokka
 
 HTseq 
+
+why did we do this - to get knowledge about what organsims there were at the two different locations. 
