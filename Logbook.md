@@ -89,6 +89,9 @@ sbatch CheckM_script.sh
 9/5 run prokka
 sbatch run_prokka.sh
 
+run bwa alignment
+sbatch map_rna_reads.sh
+
 
 
 
