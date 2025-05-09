@@ -20,5 +20,6 @@ Use bin 31, 2, 40, 13, 44, 22, 18, 15, 17, 8
 
 
 HTseq 
+Remove all rows with ## and look for cds only
 
 why did we do this - to get knowledge about what organsims there were at the two different locations. 
