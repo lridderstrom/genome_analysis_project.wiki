@@ -16,6 +16,8 @@ Metabat
 CheckM
 
 Prokka
+Use bin 31, 2, 40, 13, 44, 22, 18, 15, 17, 8
+
 
 HTseq 
 
