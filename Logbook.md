@@ -92,6 +92,15 @@ sbatch run_prokka.sh
 run bwa alignment
 sbatch map_rna_reads.sh
 
+12/5 
+clean .gff files to be able to run htseq:
+
+[liri5181@rackham1 genome_analysis_project]$ for GFF in /home/liri5181/genome_analysis_project/analyses/dna/04_annotation/prokka_output/*/*.gff; do
+>   CLEANED="${GFF%.gff}_clean.gff"
+>   grep -v '^#' "$GFF" > "$CLEANED"
+> done
+
+
 
 
 
