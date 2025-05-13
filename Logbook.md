@@ -100,6 +100,9 @@ clean .gff files to be able to run htseq:
 >   grep -v '^#' "$GFF" > "$CLEANED"
 > done
 
+run htseq
+sbatch run_htseq.sh
+
 
 
 
