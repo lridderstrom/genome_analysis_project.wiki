@@ -103,6 +103,11 @@ clean .gff files to be able to run htseq:
 run htseq
 sbatch run_htseq.sh
 
+clean files from dna sequence: 
+
+[liri5181@rackham2 bin_8]$ sed '/^>k/,$d' bin_8_clean.gff > bin_8_new_clean.gff
+
+
 
 
 
