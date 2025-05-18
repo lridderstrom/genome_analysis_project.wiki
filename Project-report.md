@@ -1,10 +1,11 @@
 The paper used in this project was paper 3, Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”. 
 
+The aim of the project was to study the difference in bacteria and their expressions in two separate environments, one with low oxygen levels and one with normal levels of oxygen. For this, there were two samples from each location which made four samples in total. The sequencing then gave paired end reads of both DNA and RNA. These reads were then used for the analysis which was performed in Uppmax.  
 
-Methods used in the project: 
+The first software that was used was FastQC. This program is utilized for checking the quality of the reads, both DNA and RNA.  
+Results:  
 
-FastQC 
-Used for checking the quality of the sequencing. 
+It can be seen that the quality of the DNA reads are good, which should be the case since they were already pretrimmed to save some time. The RNA reads however, were of poorer quality and therefore in need of trimming. It can be seen that the RNA reads still have adapters left and some of the sequencing was not good either. Therefore the next software used was trimmomatic to trim the RNA reads.  
 
 Trimmomatic
 Used for trimming the rna reads so they get better quality
