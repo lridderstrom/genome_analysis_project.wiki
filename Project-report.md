@@ -7,18 +7,14 @@ Results:
 
 It can be seen that the quality of the DNA reads are good, which should be the case since they were already pretrimmed to save some time. The RNA reads however, were of poorer quality and therefore in need of trimming. It can be seen that the RNA reads still have adapters left and some of the sequencing was not good either. Therefore the next software used was trimmomatic to trim the RNA reads.  
 
-Trimmomatic
-Used for trimming the rna reads so they get better quality
+After using trimmomatic, the quality of the trimmed RNA reads were once again checked with FastQC. This time, it could be seen that the quality had been drastically improved and the reads could be used for the rest of the analysis. 
 
+The next step was to assemble the metagenome. This was done using Megahit. The assembly was then evaluated with the software Quast. The reuslts from quast showed that the assembly was of quite good quality. 
 
-Megahit
-Used to assemble the metagenome
+After that it was time to map the DNA reads to the metagenome as the result was used when binning to ....
 
-Quast
-Evaluates the assembly of the metagenome
+Then it was time for binning with Metabat. 
 
-Metabat
-Used to do binning
 
 CheckM
 Evaluates the bins
