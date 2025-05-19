@@ -7,11 +7,11 @@ Results:
 
 It can be seen that the quality of the DNA reads are good, which should be the case since they were already pretrimmed to save some time. The RNA reads however, were of poorer quality and therefore in need of trimming. It can be seen that the RNA reads still have adapters left and some of the sequencing was not good either. Therefore the next software used was trimmomatic to trim the RNA reads.  
 
-After using trimmomatic, the quality of the trimmed RNA reads were once again checked with FastQC. This time, it could be seen that the quality had been drastically improved and the reads could be used for the rest of the analysis. 
+After using trimmomatic, the quality of the trimmed RNA reads were once again checked with FastQC. This time, it could be seen that the quality had been drastically improved and the reads could be used for the rest of the analysis. The quality of the reads improve after trimmomatic since the adapters and bad parts of the sequencing are removed. 
 
-The next step was to assemble the metagenome. This was done using Megahit. The assembly was then evaluated with the software Quast. The reuslts from quast showed that the assembly was of quite good quality. 
+The next step was to assemble the metagenome. This was done using Megahit. The assembly was then evaluated with the software Quast. The reuslts from quast showed that the assembly was of quite good quality. The GC content was 41.83% which is quite normal for bacteria.  
 
-After that it was time to map the DNA reads to the metagenome as the result was used when binning to ....
+After that it was time to map the DNA reads to the metagenome with BWA as the result was used when binning to be able to generate the depth file and make the bin be of better quality. 
 
 Then it was time for binning with Metabat. 
 
