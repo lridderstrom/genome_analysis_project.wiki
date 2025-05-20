@@ -43,6 +43,9 @@ Used for phylogenetic placement of the bins
 HTseq 
 Remove all rows with ## and look for cds only, also remove the nucleotide sequences at the bottom
 
+![image](https://github.com/user-attachments/assets/cbe746ff-7494-4142-812c-87ec90a82fc3)
+
+
 Low read count because I only use a small amount of all my bins so many of the reads from the whole sequencing will not map to these bins that I've chosen but instead other bins that I didn't include because of low quality. 
 
 why did we do this - to get knowledge about what organsims there were at the two different locations. 
