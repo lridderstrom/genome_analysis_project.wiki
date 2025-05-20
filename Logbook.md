@@ -114,6 +114,13 @@ sbatch run_htseq.sh
 run GTDB-Tk
 sbatch run_gtdbtk.sh
 
+20/5
+Sorted result from HTseq to show the genes with the highest read counts
+ for f in *_counts.txt; do
+>   { grep -v '^__' "$f" | sort -k2,2nr; grep '^__' "$f"; } > "${f%.txt}_sorted.txt"
+> done
+
+
 
 
 
