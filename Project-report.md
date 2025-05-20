@@ -20,6 +20,9 @@ After using trimmomatic, the quality of the trimmed RNA reads were once again ch
 
 The next step was to assemble the metagenome. This was done using Megahit. The assembly was then evaluated with the software Quast. The reuslts from quast showed that the assembly was of quite good quality. The GC content was 41.83% which is quite normal for bacteria.  
 
+![image](https://github.com/user-attachments/assets/e161eef1-da6c-4297-af43-5d3e8f40553c)
+
+
 After that it was time to map the DNA reads to the metagenome with BWA as the result was used when binning to be able to generate the depth file and make the bin be of better quality. 
 
 Then it was time for binning with Metabat. 
