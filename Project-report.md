@@ -22,19 +22,19 @@ Following the quality evaluation of the reads, since the RNA sequencing showed l
 After using Trimmomatic, the quality of the trimmed RNA reads were once again checked with FastQC (see figure 4). This time, it could be seen that the quality had been drastically improved and the reads could be used for the rest of the analysis. This is because Trimmomatic removes the adapters, leaving no contamination left as well as it removes bad bases in the sequencing as mentioned before.  
 
 ![image](https://github.com/user-attachments/assets/e118a677-64d9-40d3-b4fd-c1e167105a1b)
-Figure 4. 
+Figure 4. MultiQC report of the mean quality for the RNA reads after trimming them. 
 
 
 The next step was to assemble the metagenome and this was done using the software Megahit. Megahit asssembles DNA reads into longer continuous sequences, so called contigs from metagenomic data. It finds overlapping sequences and joins them, thus forming these contigs. In this project, Megahit is a good software to use since we want to assemble a metagenome and we do not have any reference genome. 
 
 After the metagenome had been assembled, it was evaluated with the software QUAST. QUAST checks the quality based on number of contigs, total length, how long the largest contig is, N50, GC content and number of missassemblies. With N50 means the length of which 50 percent of the genome is covered by contigs of that length or longer. The result is then summarized in a report.   
 
-The reuslts from quast showed that the assembly was of quite good quality. The GC content was 41.83% which is quite normal for bacteria.  
+Looking at the results from quast showed that the assembly was of quite good quality (see figure 5). The total length of assembled sequences over 1000 base pairs (bp) was around 134 Mb and the largest contig was 439 576 bp long. N50 was 2540 bp which is quite short but also relatively normal when it comes to metagenomes since there are so many different species so the sample becomes very complex. The GC content was 48.41% which is also quite normal for bacteria and indicated that the assembly was not dominated by noise.   
 
-![image](https://github.com/user-attachments/assets/e161eef1-da6c-4297-af43-5d3e8f40553c)
+![image](https://github.com/user-attachments/assets/d119dbf7-9936-45d1-9b74-387712f2e2d2)
+Figure 5. Report of results from QUAST. 
 
-
-After that it was time to map the DNA reads to the metagenome with BWA as the result was used when binning to be able to generate the depth file and make the bin be of better quality. 
+After the quality assessment of the assembly using QUAST, it was time to map the DNA reads to the metagenome with BWA. This was done since the result from BWA was used when binning to be able to generate the depth file and make the bin be of better quality. 
 
 Then it was time for binning with Metabat. After the bins were created, they were evaluated with CheckM. This generated a table where it was possible to see the completeness and contamiantion of each bin. From this table, the bins with a contamination of less than five percent and a completeness over 70 percent were chosen. This resulted in ten bins being appropriate for further analysis. These were bin 2, 8, 13, 15, 17, 18, 22, 31, 40 and 44. 
 
