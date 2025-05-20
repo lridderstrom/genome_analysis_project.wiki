@@ -2,20 +2,23 @@ The paper used in this project was paper 3, Metabolic Roles of Uncultivated Bact
 
 The aim of the project was to study the difference in bacteria and their expressions in two separate environments, one with low oxygen levels and one where hypoxia occurred. For this, there were two samples from each location which made four samples in total. The sequencing then gave paired end reads of both DNA and RNA. These reads were then used for the analysis which was performed in Uppmax.  
 
-The first software that was used was FastQC. This program is utilized for checking the quality of the reads, both DNA and RNA.  
-Results:  
+The first software that was used was FastQC. This program was utilized for checking the quality of the reads, both the DNA and RNA ones. To summarize the reuslt of the evaluation for all the sequences from RNA as well as DNA, MultiQC was run. This program takes multiple FastQC reports and summarizes the results in one report, thus making it easier to read. FastQC takes fastqc.gz files as input (which are raw sequencing files) and bases the result on adapter contamiantion, sequencing quality, GC content, duplicate reads, sequence length distribution and overrepresented sequences.  
+
+Looking at the report from MultiQC, it can be seen that  the quality of the DNA reads are good, which should be the case since they were already pretrimmed to save some time. The RNA reads however, were of poorer quality and therefore in need of trimming. The MultiQC report of RNA shows that the reads are contaminated with adapters and some of the sequencing towards the 3' end was not good either. Therefore the next software used was trimmomatic to trim the RNA reads. 
 
 ![image](https://github.com/user-attachments/assets/80e276e2-5f5b-4e57-84bc-589352c6d678)
-
+Figure 1. 
 
 ![image](https://github.com/user-attachments/assets/0118c8f5-2883-4986-b776-049042d99bc1)
+Figure 2.
 
-
-It can be seen that the quality of the DNA reads are good, which should be the case since they were already pretrimmed to save some time. The RNA reads however, were of poorer quality and therefore in need of trimming. It can be seen that the RNA reads still have adapters left and some of the sequencing was not good either. Therefore the next software used was trimmomatic to trim the RNA reads.  
+![image](https://github.com/user-attachments/assets/028be883-99c6-4bd7-b710-a57498bfbabe) 
+Figure 3. 
 
 After using trimmomatic, the quality of the trimmed RNA reads were once again checked with FastQC. This time, it could be seen that the quality had been drastically improved and the reads could be used for the rest of the analysis. The quality of the reads improve after trimmomatic since the adapters and bad parts of the sequencing are removed. 
 
 ![image](https://github.com/user-attachments/assets/e118a677-64d9-40d3-b4fd-c1e167105a1b)
+Figure 4. 
 
 
 The next step was to assemble the metagenome. This was done using Megahit. The assembly was then evaluated with the software Quast. The reuslts from quast showed that the assembly was of quite good quality. The GC content was 41.83% which is quite normal for bacteria.  
@@ -29,8 +32,8 @@ Then it was time for binning with Metabat. After the bins were created, they wer
 
 ![image](https://github.com/user-attachments/assets/b8ce31f9-543b-40f7-a1ad-11496742fdc3)
 
-After the bins had been evaluated, it was time to run prokka for annotation of the bins. The result was then used for HTseq where the .gff files that Prokka generated were used to align the reads to the bins. 
 
+After the bins had been evaluated, it was time to run prokka for annotation of the bins. The result was then used for HTseq where the .gff files that Prokka generated were used to align the reads to the bins. 
 
 GTDB-Tk 
 Used for phylogenetic placement of the bins
