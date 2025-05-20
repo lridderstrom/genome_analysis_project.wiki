@@ -48,4 +48,7 @@ Remove all rows with ## and look for cds only, also remove the nucleotide sequen
 
 Low read count because I only use a small amount of all my bins so many of the reads from the whole sequencing will not map to these bins that I've chosen but instead other bins that I didn't include because of low quality. 
 
+![image](https://github.com/user-attachments/assets/5e9f93ef-2fbc-4b67-afb0-2f50909ac953)
+
+
 why did we do this - to get knowledge about what organsims there were at the two different locations. 
