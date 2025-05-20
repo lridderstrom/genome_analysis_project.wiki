@@ -5,9 +5,15 @@ The aim of the project was to study the difference in bacteria and their express
 The first software that was used was FastQC. This program is utilized for checking the quality of the reads, both DNA and RNA.  
 Results:  
 
+![image](https://github.com/user-attachments/assets/0118c8f5-2883-4986-b776-049042d99bc1)
+
+
 It can be seen that the quality of the DNA reads are good, which should be the case since they were already pretrimmed to save some time. The RNA reads however, were of poorer quality and therefore in need of trimming. It can be seen that the RNA reads still have adapters left and some of the sequencing was not good either. Therefore the next software used was trimmomatic to trim the RNA reads.  
 
 After using trimmomatic, the quality of the trimmed RNA reads were once again checked with FastQC. This time, it could be seen that the quality had been drastically improved and the reads could be used for the rest of the analysis. The quality of the reads improve after trimmomatic since the adapters and bad parts of the sequencing are removed. 
+
+![image](https://github.com/user-attachments/assets/e118a677-64d9-40d3-b4fd-c1e167105a1b)
+
 
 The next step was to assemble the metagenome. This was done using Megahit. The assembly was then evaluated with the software Quast. The reuslts from quast showed that the assembly was of quite good quality. The GC content was 41.83% which is quite normal for bacteria.  
 
