@@ -4,16 +4,20 @@ The aim of the project was to study the difference in bacteria and their express
 
 The first software that was used was FastQC. This program was utilized for checking the quality of the reads, both the DNA and RNA ones. To summarize the reuslt of the evaluation for all the sequences from RNA as well as DNA, MultiQC was run. This program takes multiple FastQC reports and summarizes the results in one report, thus making it easier to read. FastQC takes fastqc.gz files as input (which are raw sequencing files) and bases the result on adapter contamiantion, sequencing quality, GC content, duplicate reads, sequence length distribution and overrepresented sequences.  
 
-Looking at the report from MultiQC, it can be seen that  the quality of the DNA reads are good, which should be the case since they were already pretrimmed to save some time. The RNA reads however, were of poorer quality and therefore in need of trimming. The MultiQC report of RNA shows that the reads are contaminated with adapters and some of the sequencing towards the 3' end was not good either. Therefore the next software used was trimmomatic to trim the RNA reads. 
+Looking at the report from MultiQC (see figure 1), it can be seen that  the quality of the DNA reads are good, which should be the case since they were already pretrimmed to save some computational time. The RNA reads however (see figure 2), were of poorer quality and therefore in need of trimming. The MultiQC report of RNA shows that the reads were contaminated with adapters and some of the sequencing towards the 3' end were not good either. 
+
+There was also an interesting observation made during the quality evaluation. As mentioned before, FastQC assesses the quality based on GC content. This graph would under ordinary circumstances be normally distributed but looking at the result from the MultiQC report (see figure 3) it can be seen that there are two peaks instead of one. This is most likely because we do not have an ordinary genome, but a metagenome. Metagenomes contain genes from multiple species and therefore, the GC content will also differ, thus leading to a not normally distributed curve.   
 
 ![image](https://github.com/user-attachments/assets/80e276e2-5f5b-4e57-84bc-589352c6d678)
-Figure 1. 
+Figure 1. MultiQC report of the mean quality for the DNA reads. 
 
 ![image](https://github.com/user-attachments/assets/0118c8f5-2883-4986-b776-049042d99bc1)
-Figure 2.
+Figure 2. MultiQC report of the mean quality for the RNA reads before trimming.
 
 ![image](https://github.com/user-attachments/assets/028be883-99c6-4bd7-b710-a57498bfbabe) 
-Figure 3. 
+Figure 3. MultiQC report of GC content for the DNA reads. 
+
+Following the quality evaluation of the reads, since the RNA sequencing showed lower quality, the reads had to be trimmed. This was executed with Trimmomatic. Trimmomatic is used for trimming adapters and low quality bases in the seqeuncing. It uses the ILLUMINACLIP parameter with the Illumina adapter file to remove the adapters and the SLIDINGWINDOW parameter to remove bases of low quality. The sliding window used in this project was 4:15 which means that Trimmomatic removes the bases where the average quality is lower than 15 in a window of four bases.  
 
 After using trimmomatic, the quality of the trimmed RNA reads were once again checked with FastQC. This time, it could be seen that the quality had been drastically improved and the reads could be used for the rest of the analysis. The quality of the reads improve after trimmomatic since the adapters and bad parts of the sequencing are removed. 
 
