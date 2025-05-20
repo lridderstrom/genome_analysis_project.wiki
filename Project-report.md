@@ -27,6 +27,8 @@ After that it was time to map the DNA reads to the metagenome with BWA as the re
 
 Then it was time for binning with Metabat. 
 
+![image](https://github.com/user-attachments/assets/b8ce31f9-543b-40f7-a1ad-11496742fdc3)
+
 
 CheckM
 Evaluates the bins
