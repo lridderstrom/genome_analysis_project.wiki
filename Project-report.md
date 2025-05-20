@@ -5,6 +5,9 @@ The aim of the project was to study the difference in bacteria and their express
 The first software that was used was FastQC. This program is utilized for checking the quality of the reads, both DNA and RNA.  
 Results:  
 
+![image](https://github.com/user-attachments/assets/80e276e2-5f5b-4e57-84bc-589352c6d678)
+
+
 ![image](https://github.com/user-attachments/assets/0118c8f5-2883-4986-b776-049042d99bc1)
 
 
