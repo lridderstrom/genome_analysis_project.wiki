@@ -33,3 +33,8 @@ about them, etc.
 ● Any general thoughts, discussions, speculation, etc. that you may have about the
 project and your overall results
 ● Also suggested: A daily log of what you did on each day of work
+
+
+Location 37 = low oxygen
+
+Location 39 = high oxygen
