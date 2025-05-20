@@ -19,13 +19,17 @@ Figure 3. MultiQC report of GC content for the DNA reads.
 
 Following the quality evaluation of the reads, since the RNA sequencing showed lower quality, the reads had to be trimmed. This was executed with Trimmomatic. Trimmomatic is used for trimming adapters and low quality bases in the seqeuncing. It uses the ILLUMINACLIP parameter with the Illumina adapter file to remove the adapters and the SLIDINGWINDOW parameter to remove bases of low quality. The sliding window used in this project was 4:15 which means that Trimmomatic removes the bases where the average quality is lower than 15 in a window of four bases.  
 
-After using trimmomatic, the quality of the trimmed RNA reads were once again checked with FastQC. This time, it could be seen that the quality had been drastically improved and the reads could be used for the rest of the analysis. The quality of the reads improve after trimmomatic since the adapters and bad parts of the sequencing are removed. 
+After using Trimmomatic, the quality of the trimmed RNA reads were once again checked with FastQC (see figure 4). This time, it could be seen that the quality had been drastically improved and the reads could be used for the rest of the analysis. This is because Trimmomatic removes the adapters, leaving no contamination left as well as it removes bad bases in the sequencing as mentioned before.  
 
 ![image](https://github.com/user-attachments/assets/e118a677-64d9-40d3-b4fd-c1e167105a1b)
 Figure 4. 
 
 
-The next step was to assemble the metagenome. This was done using Megahit. The assembly was then evaluated with the software Quast. The reuslts from quast showed that the assembly was of quite good quality. The GC content was 41.83% which is quite normal for bacteria.  
+The next step was to assemble the metagenome and this was done using the software Megahit. Megahit asssembles DNA reads into longer continuous sequences, so called contigs from metagenomic data. It finds overlapping sequences and joins them, thus forming these contigs. In this project, Megahit is a good software to use since we want to assemble a metagenome and we do not have any reference genome. 
+
+After the metagenome had been assembled, it was evaluated with the software QUAST. QUAST checks the quality based on number of contigs, total length, how long the largest contig is, N50, GC content and number of missassemblies. With N50 means the length of which 50 percent of the genome is covered by contigs of that length or longer. The result is then summarized in a report.   
+
+The reuslts from quast showed that the assembly was of quite good quality. The GC content was 41.83% which is quite normal for bacteria.  
 
 ![image](https://github.com/user-attachments/assets/e161eef1-da6c-4297-af43-5d3e8f40553c)
 
