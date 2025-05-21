@@ -43,13 +43,16 @@ This generated a table (see figure 6) where it was possible to see the completen
 Figure 6. Table of results from CheckM. 
 
 
-After the bins had been evaluated, it was time to run Prokka for annotation of the bins. Prokka is a software that .... The outputs are .gff, .fna and  
+After the bins had been evaluated, it was time to run Prokka for annotation of the bins. Prokka is a software that .... The outputs are .gff, .fna and
 
-The result was then used for HTseq where the .gff files that Prokka generated were used to align the reads to the bins. HTseq uses the .gff files from Prokka and the bam files from BWA to align the RNA reads to specific genes in each bin and location. To get HTseq to work, all rows that started with ## had to be removed as well as the nucleotide sequence at the bottom of each .gff file since HTseq assumes that the .gff file contains nine columns and will not work otherwise.   
+After Prokka BWA was run again but this time to map the RNA reads to the bins.   
+
+The result was then used for HTseq where the .gff files that Prokka generated were used to count the number of reads that were aligned to each gene in the different bins. HTseq uses the .gff files from Prokka and the bam files from BWA to align the RNA reads to specific genes in each bin and location. To get HTseq to work, all rows that started with ## had to be removed as well as the nucleotide sequence at the bottom of each .gff file since HTseq assumes that the .gff file contains nine columns and will not work otherwise.   
 
 GTDB-Tk 
 Used for phylogenetic placement of the bins
 
+After all the steps in the project had been completed, an expression analysis was done where the result from HTseq was plotted (see figures 7-16). 
 
 ![bin_2_top20_readcounts](https://github.com/user-attachments/assets/70b2ebe2-f038-4591-8f4a-b29404dac871)
 Figure 7. 
