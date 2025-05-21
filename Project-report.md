@@ -36,30 +36,52 @@ Figure 5. Report of results from QUAST.
 
 After the quality assessment of the assembly using QUAST, it was time to map the DNA reads to the metagenome with BWA. This was done since the result from BWA was used when binning to be able to generate the depth file and make the bin be of better quality. 
 
-Then it was time for binning with Metabat. After the bins were created, they were evaluated with CheckM. This generated a table where it was possible to see the completeness and contamiantion of each bin. From this table, the bins with a contamination of less than five percent and a completeness over 70 percent were chosen. This resulted in ten bins being appropriate for further analysis. These were bin 2, 8, 13, 15, 17, 18, 22, 31, 40 and 44. 
+Then it was time for binning with Metabat. After the bins were created, they were evaluated with CheckM. CheckM evaluates the bins based on completeness, contamination and ...  
+This generated a table (see figure 6) where it was possible to see the completeness and contamiantion of each bin. From this table, the bins with a contamination of less than five percent and a completeness over 70 percent were chosen. This resulted in ten bins being appropriate for further analysis. These were bin 2, 8, 13, 15, 17, 18, 22, 31, 40 and 44. 
 
 ![image](https://github.com/user-attachments/assets/b8ce31f9-543b-40f7-a1ad-11496742fdc3)
+Figure 6. Table of results from CheckM. 
 
 
-After the bins had been evaluated, it was time to run prokka for annotation of the bins. The result was then used for HTseq where the .gff files that Prokka generated were used to align the reads to the bins. 
+After the bins had been evaluated, it was time to run Prokka for annotation of the bins. Prokka is a software that .... The outputs are .gff, .fna and  
+
+The result was then used for HTseq where the .gff files that Prokka generated were used to align the reads to the bins. HTseq uses the .gff files from Prokka and the bam files from BWA to align the RNA reads to specific genes in each bin and location. To get HTseq to work, all rows that started with ## had to be removed as well as the nucleotide sequence at the bottom of each .gff file since HTseq assumes that the .gff file contains nine columns and will not work otherwise.   
 
 GTDB-Tk 
 Used for phylogenetic placement of the bins
 
-HTseq 
-Remove all rows with ## and look for cds only, also remove the nucleotide sequences at the bottom
 
 ![bin_2_top20_readcounts](https://github.com/user-attachments/assets/70b2ebe2-f038-4591-8f4a-b29404dac871)
-![bin_8_top20_readcounts](https://github.com/user-attachments/assets/6daf64ac-2228-4e8c-b505-6d94e9c3e438)
-![bin_13_top20_readcounts](https://github.com/user-attachments/assets/0b1a1d2f-d6af-4481-b75d-69303ba20315)
-![bin_15_top20_readcounts](https://github.com/user-attachments/assets/2c1a7cb5-24ff-4d19-a3fa-dfa29bfcb8af)
-![bin_17_top20_readcounts](https://github.com/user-attachments/assets/c84b0f31-deb1-4234-9a45-0da98b3d6da3)
-![bin_18_top20_readcounts](https://github.com/user-attachments/assets/4c529587-2807-4f18-8c88-d83062c162cf)
-![bin_22_top20_readcounts](https://github.com/user-attachments/assets/e6c7a28b-f763-4f29-9059-40bfd37a995a)
-![bin_31_top20_readcounts](https://github.com/user-attachments/assets/0a1a24a9-4778-493f-8fac-b2eb07a53635)
-![bin_40_top20_readcounts](https://github.com/user-attachments/assets/99239f5f-63b8-41e5-a5ec-3d6ae12c9a05)
-![bin_44_top20_readcounts](https://github.com/user-attachments/assets/30e11d67-5648-41bf-9de1-29e298f163f9)
+Figure 7. 
 
+![bin_8_top20_readcounts](https://github.com/user-attachments/assets/6daf64ac-2228-4e8c-b505-6d94e9c3e438)
+Figure 8.
+
+![bin_13_top20_readcounts](https://github.com/user-attachments/assets/0b1a1d2f-d6af-4481-b75d-69303ba20315)
+Figure 9.
+
+![bin_15_top20_readcounts](https://github.com/user-attachments/assets/2c1a7cb5-24ff-4d19-a3fa-dfa29bfcb8af)
+Figure 10.
+
+![bin_17_top20_readcounts](https://github.com/user-attachments/assets/c84b0f31-deb1-4234-9a45-0da98b3d6da3)
+Figure 11
+
+![bin_18_top20_readcounts](https://github.com/user-attachments/assets/4c529587-2807-4f18-8c88-d83062c162cf)
+Figure 12.
+
+![bin_22_top20_readcounts](https://github.com/user-attachments/assets/e6c7a28b-f763-4f29-9059-40bfd37a995a)
+Figure 13.
+
+![bin_31_top20_readcounts](https://github.com/user-attachments/assets/0a1a24a9-4778-493f-8fac-b2eb07a53635)
+Figure 14.
+
+![bin_40_top20_readcounts](https://github.com/user-attachments/assets/99239f5f-63b8-41e5-a5ec-3d6ae12c9a05)
+Figure 15.
+
+![bin_44_top20_readcounts](https://github.com/user-attachments/assets/30e11d67-5648-41bf-9de1-29e298f163f9)
+Figure 16. 
+
+The figures above (see figure 7-16) show the top 20 genes with the highest read count for each bin in each location. 
 
 
 Low read count because I only use a small amount of all my bins so many of the reads from the whole sequencing will not map to these bins that I've chosen but in
