@@ -47,9 +47,9 @@ After the bins had been evaluated and some of them chosen to analyse further, it
 ![image](https://github.com/user-attachments/assets/770aa07d-3b7f-41cb-8cad-4ab8267407e8)
 Figure 7. Part of the .gff file from bin 44. 
 
-When the annotation with Prokka had been performed, BWA was run again but this time the intention was to map the RNA reads to the bins. This was done    
+When the annotation with Prokka had been performed, BWA was run again but this time the intention was to map the RNA reads to the bins. This was done to find which reads belonged to which bin and thus, which organism the read originated from.    
 
-The result was then used for HTseq where the .gff files that Prokka generated were used to count the number of reads that were aligned to each gene in the different bins. HTseq uses the .gff files from Prokka and the bam files from BWA to align the RNA reads to specific genes in each bin and location. To get HTseq to work, all rows that started with ## had to be removed as well as the nucleotide sequence at the bottom of each .gff file since HTseq assumes that the .gff file contains nine columns and will not work otherwise.   
+The results from Prokka and BWA (where the RNA reads were mapped) were then used when running HTseq. HTseq was run to count the number of reads that were aligned to each gene in the different bins. HTseq uses the .gff files from Prokka and the bam files from BWA and iterates through each bin, looking for an overlap between a read and a gene. If it finds an overlap, it adds plus one to the count for that gene. This way, the result will be a file for each bin where each gene has a count on how many reads that were mapped to that specific gene and this is very useful when performing an expression analysis. To get HTseq to work, all rows that started with ## had to be removed as well as the nucleotide sequence at the bottom of each .gff file since HTseq assumes that the file contains nine columns and will not work otherwise.   
 
 GTDB-Tk 
 Used for phylogenetic placement of the bins
