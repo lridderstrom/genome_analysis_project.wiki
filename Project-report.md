@@ -34,18 +34,20 @@ Looking at the results from quast showed that the assembly was of quite good qua
 ![image](https://github.com/user-attachments/assets/d119dbf7-9936-45d1-9b74-387712f2e2d2)
 Figure 5. Report of results from QUAST. 
 
-After the quality assessment of the assembly using QUAST, it was time to map the DNA reads to the metagenome with BWA. This was done since the result from BWA was used when binning to be able to generate the depth file and make the bin be of better quality. 
+After the quality assessment of the assembly using QUAST, it was time to map the DNA reads to the metagenome with BWA. This was done since it gives information about the coverage for each contig which is very important when binning. The coverage makes it easier for Metabat to tell which contigs that have the same origin since if the coverage is similar for two samples across different samples, it is very likely that those contigs belong to the same organism. The result from BWA was also used to generate the depth file which calculates the coverage and thus make the bin be of better quality.  
 
-Then it was time for binning with Metabat. After the bins were created, they were evaluated with CheckM. CheckM evaluates the bins based on completeness, contamination and ...  
-This generated a table (see figure 6) where it was possible to see the completeness and contamiantion of each bin. From this table, the bins with a contamination of less than five percent and a completeness over 70 percent were chosen. This resulted in ten bins being appropriate for further analysis. These were bin 2, 8, 13, 15, 17, 18, 22, 31, 40 and 44. 
+When that step was done it was time for binning with Metabat. After the bins were created, they were evaluated with CheckM. CheckM calculates the completeness and contamination of each bin and makes the evaluation based on those numbers. For a good bin, you want as high completeness as possible and a low contamination percentage. Running CheckM on the bins generated a table (see figure 6) where it was possible to see the completeness and contamiantion of each bin. From this table, the bins with a contamination of less than five percent and a completeness over 70 percent were chosen. This resulted in ten bins being appropriate for further analysis. These were bin 2, 8, 13, 15, 17, 18, 22, 31, 40 and 44. 
 
 ![image](https://github.com/user-attachments/assets/b8ce31f9-543b-40f7-a1ad-11496742fdc3)
 Figure 6. Table of results from CheckM. 
 
 
-After the bins had been evaluated, it was time to run Prokka for annotation of the bins. Prokka is a software that .... The outputs are .gff, .fna and
+After the bins had been evaluated and some of them chosen to analyse further, it was time to run Prokka for annotation of these bins. Prokka is a software that identifies the coding sequences (CDS), i.e. the genes, in the metagenome. It also predicts the function of these genes based on similarities to other proteins from known databases such as UniProt. Furthermore, it also annotates genes that make RNA, such as tRNA and rRNA. Figure 7 is an example of how an output from Prokka looks. The file that is shown is a sliver of the .gff file from bin 44. Here we can see that the program has annotated each gene and also tried to predict its function. 
 
-After Prokka BWA was run again but this time to map the RNA reads to the bins.   
+![image](https://github.com/user-attachments/assets/770aa07d-3b7f-41cb-8cad-4ab8267407e8)
+Figure 7. Part of the .gff file from bin 44. 
+
+When the annotation with Prokka had been performed, BWA was run again but this time the intention was to map the RNA reads to the bins. This was done    
 
 The result was then used for HTseq where the .gff files that Prokka generated were used to count the number of reads that were aligned to each gene in the different bins. HTseq uses the .gff files from Prokka and the bam files from BWA to align the RNA reads to specific genes in each bin and location. To get HTseq to work, all rows that started with ## had to be removed as well as the nucleotide sequence at the bottom of each .gff file since HTseq assumes that the .gff file contains nine columns and will not work otherwise.   
 
