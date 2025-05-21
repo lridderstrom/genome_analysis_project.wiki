@@ -55,16 +55,17 @@ Used for phylogenetic placement of the bins
 | Bin     | Domain       | Phylum            | Class             | Order             | Family           | Genus         | Species                    |
 |---------|--------------|-------------------|-------------------|-------------------|------------------|---------------|----------------------------|
 | bin_2   | d__Bacteria  | p__Planctomycetota| c__Planctomycetia | o__Pirellulales   | f__UBA1268       | g__QWPN01     | s__QWPN01 sp027592945      |
-| bin_8   | d__Bacteria  | p__Actinomycetota | c__Actinomycetes  | o__S36-B12        | f__GCA-2699445   | g__GCA-2699445|                            |
-| bin_13  | d__Bacteria  | p__Actinomycetota | c__Acidimicrobiia | o__Acidimicrobiales| f__Ilumatobacteraceae | g__Ilumatobacter_A |                      |
-| bin_15  | d__Bacteria  | p__Marinisomatota | c__UBA8477        | o__UBA8477        | f__JABMPR01      | g__JABMPR01   |                            |
+| bin_8   | d__Bacteria  | p__Actinomycetota | c__Actinomycetes  | o__S36-B12        | f__GCA-2699445   | g__GCA-2699445|     N/A                       |
+| bin_13  | d__Bacteria  | p__Actinomycetota | c__Acidimicrobiia | o__Acidimicrobiales| f__Ilumatobacteraceae | g__Ilumatobacter_A |         N/A             |
+| bin_15  | d__Bacteria  | p__Marinisomatota | c__UBA8477        | o__UBA8477        | f__JABMPR01      | g__JABMPR01   |           N/A                 |
 | bin_17  | d__Bacteria  | p__Planctomycetota| c__Planctomycetia | o__Pirellulales   | f__UBA1268       | g__UBA1268    | s__UBA1268 sp009922585     |
 | bin_18  | d__Bacteria  | p__Marinisomatota | c__Marinisomatia  | o__Marinisomatales| f__TCS55         | g__TCS55      | s__TCS55 sp001577025       |
-| bin_22  | d__Bacteria  | p__Nitrospinota   | c__Nitrospinia    | o__Nitrospinales  | f__VA-1          | g__Nitrohelix|                            |
-| bin_31  | d__Bacteria  | p__Marinisomatota | c__Marinisomatia  | o__Marinisomatales| f__TCS55         | g__UBA2126    |                            |
-| bin_40  | d__Bacteria  | p__Pseudomonadota | c__Gammaproteobacteria | o__Chromatiales | f__Sedimenticolaceae | g__VMDJ01 |                            |
+| bin_22  | d__Bacteria  | p__Nitrospinota   | c__Nitrospinia    | o__Nitrospinales  | f__VA-1          | g__Nitrohelix|           N/A                 |
+| bin_31  | d__Bacteria  | p__Marinisomatota | c__Marinisomatia  | o__Marinisomatales| f__TCS55         | g__UBA2126    |          N/A                  |
+| bin_40  | d__Bacteria  | p__Pseudomonadota | c__Gammaproteobacteria | o__Chromatiales | f__Sedimenticolaceae | g__VMDJ01 |        N/A                    |
 | bin_44  | d__Bacteria  | p__Actinomycetota | c__Acidimicrobiia | o__Acidimicrobiales| f__UBA8592      | g__UBA8592    | s__UBA8592 sp002380145     |
 
+Table 1. Table of taxonomic IDs for each bin that was of high enough quality to continue using for the rest of the analysis. 
 
 After all the steps in the project had been completed, an expression analysis was done where the result from HTseq was plotted (see figures 7-16). As can be seen when looking at the barplots, the read count for each bin was quite low with the highest being around 600 reads to one gene in bin ... This can be explained by the fact that only a fourth of all the bins were used for further analysis due to the remaining bins having too low quality to be accounted for. Therefore, it is most likely that many of the RNA reads did not map to the bins that were chosen but would have mapped to other bins that were not in the analysis, thus leading to a lower read count over all.  
 
