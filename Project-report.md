@@ -68,7 +68,7 @@ To get a phylogenetic placement of the bins GTDB-Tk was used. A phylogenetic pla
 
 Table 1. Table of taxonomic IDs for each bin that was of high enough quality to continue using for the rest of the analysis. 
 
-After all the other steps in the project down to the phylogenetic placement had been completed, an expression analysis was done where the results from HTseq were plotted (see figures 8-17). 
+After all the other steps in the project down to the phylogenetic placement had been completed, an expression analysis was done where the results from HTseq were plotted (see figures 8-17). For plotting the graphs, the output files from HTseq were sorted so that the genes with the highest read counts was placed first for each bin in both of the locations. Then, the top 20 genes 
 
 As can be seen when looking at the barplots, the read count for each bin was quite low with the highest being around 600 reads to one gene in bin 44. This can be explained by the fact that only a fourth of all the bins were used for further analysis due to the remaining bins having too low quality to be accounted for. Therefore, it is most likely that many of the RNA reads did not map to the bins that were chosen but would have mapped to other bins that were not in the analysis, thus leading to a lower read count over all.  
 
