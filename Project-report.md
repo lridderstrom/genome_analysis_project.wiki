@@ -68,7 +68,7 @@ To get a phylogenetic placement of the bins GTDB-Tk was used. A phylogenetic pla
 
 Table 1. Table of taxonomic IDs for each bin that was of high enough quality to continue using for the rest of the analysis. 
 
-After all the other steps in the project down to the phylogenetic placement had been completed, an expression analysis was done where the results from HTseq were plotted (see figures 8-17). For plotting the graphs, the output files from HTseq were sorted so that the genes with the highest read counts was placed first for each bin in both of the locations. Then, the top 20 genes 
+After all the other steps in the project down to the phylogenetic placement had been completed, an expression analysis was done where the results from HTseq were plotted (see figures 8-17). For plotting the graphs, the output files from HTseq were sorted so that the genes with the highest read counts was placed first for each bin in both of the locations. Then, the top 20 genes from each bin in each location were turned into barplots, one graph per bin (see figures 8-17). 
 
 As can be seen when looking at the barplots, the read count for each bin was quite low with the highest being around 600 reads to one gene in bin 44. This can be explained by the fact that only a fourth of all the bins were used for further analysis due to the remaining bins having too low quality to be accounted for. Therefore, it is most likely that many of the RNA reads did not map to the bins that were chosen but would have mapped to other bins that were not in the analysis, thus leading to a lower read count over all.  
 
@@ -102,10 +102,8 @@ Figure 16.
 ![bin_44_top20_readcounts](https://github.com/user-attachments/assets/30e11d67-5648-41bf-9de1-29e298f163f9)
 Figure 17. 
 
-The figures above (see figure 8-17) show the top 20 genes with the highest read count for each bin in each location. 
-
-
-Low read count because I only use a small amount of all my bins so many of the reads from the whole sequencing will not map to these bins that I've chosen but instead other bins that I didn't include because of low quality. 
+When comparing the genes that are expressed in the hypoxic vs low oxygen environments, it can be seen that some of them are highly expressed in an organism (e.g. one bin) when it is exposed to hypoxia while they remain expressed on lower levels when the same species are in an environment where oxygen is present. This indicates that the gene has an important role when it comes to the survival of the organism in a hypoxic environment. For example, the gene 
+ 
 
 
 
