@@ -52,7 +52,7 @@ The result was then used for HTseq where the .gff files that Prokka generated we
 GTDB-Tk 
 Used for phylogenetic placement of the bins
 
-After all the steps in the project had been completed, an expression analysis was done where the result from HTseq was plotted (see figures 7-16). 
+After all the steps in the project had been completed, an expression analysis was done where the result from HTseq was plotted (see figures 7-16). As can be seen when looking at the barplots, the read count for each bin was quite low with the highest being around 600 reads to one gene in bin ... This can be explained by the fact that only a fourth of all the bins were used for further analysis due to the remaining bins having too low quality to be accounted for. Therefore, it is most likely that many of the RNA reads did not map to the bins that were chosen but would have mapped to other bins that were not in the analysis, thus leading to a lower read count over all.  
 
 ![bin_2_top20_readcounts](https://github.com/user-attachments/assets/70b2ebe2-f038-4591-8f4a-b29404dac871)
 Figure 7. 
@@ -87,8 +87,7 @@ Figure 16.
 The figures above (see figure 7-16) show the top 20 genes with the highest read count for each bin in each location. 
 
 
-Low read count because I only use a small amount of all my bins so many of the reads from the whole sequencing will not map to these bins that I've chosen but in
-stead other bins that I didn't include because of low quality. 
+Low read count because I only use a small amount of all my bins so many of the reads from the whole sequencing will not map to these bins that I've chosen but instead other bins that I didn't include because of low quality. 
 
 
 
