@@ -51,8 +51,7 @@ When the annotation with Prokka had been performed, BWA was run again but this t
 
 The results from Prokka and BWA (where the RNA reads were mapped) were then used when running HTseq. HTseq was run to count the number of reads that were aligned to each gene in the different bins. HTseq uses the .gff files from Prokka and the bam files from BWA and iterates through each bin, looking for an overlap between a read and a gene. If it finds an overlap, it adds plus one to the count for that gene. This way, the result will be a file for each bin where each gene has a count on how many reads that were mapped to that specific gene and this is very useful when performing an expression analysis. To get HTseq to work, all rows that started with ## had to be removed as well as the nucleotide sequence at the bottom of each .gff file since HTseq assumes that the file contains nine columns and will not work otherwise.   
 
-GTDB-Tk 
-Used for phylogenetic placement of the bins
+To get a phylogenetic placement of the bins GTDB-Tk was used. A phylogenetic placement is done to tell which organisms the bins contain. When doing the placement, it will also say what lineages the organsims have. This way, it is possible to know which domain, phylum, class, order, family, genus and species a bin belongs to. GTDB-Tk is a good program to use for this since it generates a phylogenetic tree with the bins while also naming the taxonomy for each bin. It does this by finding so called marker genes. These genes are highly conserved and exist in most bacteria. Because of this, they can give a good indication on which lineage the organism belongs to. The software also compares the marker genes to the Genome Taxonomy Database (thereby GTDB) which is a phylogeny-based taxonomy to place the bins correctly on the tree. Table 1 shows the result from GTDB-Tk with each bin having been placed in their own taxonomy. Looking at the results, it can be seen that some of the bins do not have any data in the species column. This might be due to there not being any matches against the reference in GTDB or it might be a new species that does not have a reference yet. The latter is quite likely when working with metagenomes from samples taken from different environments since many of the organisms in those samples have yet to be cultivated.  
 
 | Bin     | Domain       | Phylum            | Class             | Order             | Family           | Genus         | Species                    |
 |---------|--------------|-------------------|-------------------|-------------------|------------------|---------------|----------------------------|
@@ -69,39 +68,39 @@ Used for phylogenetic placement of the bins
 
 Table 1. Table of taxonomic IDs for each bin that was of high enough quality to continue using for the rest of the analysis. 
 
-After all the steps in the project had been completed, an expression analysis was done where the result from HTseq was plotted (see figures 7-16). As can be seen when looking at the barplots, the read count for each bin was quite low with the highest being around 600 reads to one gene in bin ... This can be explained by the fact that only a fourth of all the bins were used for further analysis due to the remaining bins having too low quality to be accounted for. Therefore, it is most likely that many of the RNA reads did not map to the bins that were chosen but would have mapped to other bins that were not in the analysis, thus leading to a lower read count over all.  
+After all the other steps in the project down to the phylogenetic placement had been completed, an expression analysis was done where the result from HTseq was plotted (see figures 8-17). As can be seen when looking at the barplots, the read count for each bin was quite low with the highest being around 600 reads to one gene in bin ... This can be explained by the fact that only a fourth of all the bins were used for further analysis due to the remaining bins having too low quality to be accounted for. Therefore, it is most likely that many of the RNA reads did not map to the bins that were chosen but would have mapped to other bins that were not in the analysis, thus leading to a lower read count over all.  
 
 ![bin_2_top20_readcounts](https://github.com/user-attachments/assets/70b2ebe2-f038-4591-8f4a-b29404dac871)
-Figure 7. 
+Figure 8. 
 
 ![bin_8_top20_readcounts](https://github.com/user-attachments/assets/6daf64ac-2228-4e8c-b505-6d94e9c3e438)
-Figure 8.
-
-![bin_13_top20_readcounts](https://github.com/user-attachments/assets/0b1a1d2f-d6af-4481-b75d-69303ba20315)
 Figure 9.
 
-![bin_15_top20_readcounts](https://github.com/user-attachments/assets/2c1a7cb5-24ff-4d19-a3fa-dfa29bfcb8af)
+![bin_13_top20_readcounts](https://github.com/user-attachments/assets/0b1a1d2f-d6af-4481-b75d-69303ba20315)
 Figure 10.
 
-![bin_17_top20_readcounts](https://github.com/user-attachments/assets/c84b0f31-deb1-4234-9a45-0da98b3d6da3)
-Figure 11
+![bin_15_top20_readcounts](https://github.com/user-attachments/assets/2c1a7cb5-24ff-4d19-a3fa-dfa29bfcb8af)
+Figure 11.
 
-![bin_18_top20_readcounts](https://github.com/user-attachments/assets/4c529587-2807-4f18-8c88-d83062c162cf)
+![bin_17_top20_readcounts](https://github.com/user-attachments/assets/c84b0f31-deb1-4234-9a45-0da98b3d6da3)
 Figure 12.
 
-![bin_22_top20_readcounts](https://github.com/user-attachments/assets/e6c7a28b-f763-4f29-9059-40bfd37a995a)
+![bin_18_top20_readcounts](https://github.com/user-attachments/assets/4c529587-2807-4f18-8c88-d83062c162cf)
 Figure 13.
 
-![bin_31_top20_readcounts](https://github.com/user-attachments/assets/0a1a24a9-4778-493f-8fac-b2eb07a53635)
+![bin_22_top20_readcounts](https://github.com/user-attachments/assets/e6c7a28b-f763-4f29-9059-40bfd37a995a)
 Figure 14.
 
-![bin_40_top20_readcounts](https://github.com/user-attachments/assets/99239f5f-63b8-41e5-a5ec-3d6ae12c9a05)
+![bin_31_top20_readcounts](https://github.com/user-attachments/assets/0a1a24a9-4778-493f-8fac-b2eb07a53635)
 Figure 15.
 
-![bin_44_top20_readcounts](https://github.com/user-attachments/assets/30e11d67-5648-41bf-9de1-29e298f163f9)
-Figure 16. 
+![bin_40_top20_readcounts](https://github.com/user-attachments/assets/99239f5f-63b8-41e5-a5ec-3d6ae12c9a05)
+Figure 16.
 
-The figures above (see figure 7-16) show the top 20 genes with the highest read count for each bin in each location. 
+![bin_44_top20_readcounts](https://github.com/user-attachments/assets/30e11d67-5648-41bf-9de1-29e298f163f9)
+Figure 17. 
+
+The figures above (see figure 8-17) show the top 20 genes with the highest read count for each bin in each location. 
 
 
 Low read count because I only use a small amount of all my bins so many of the reads from the whole sequencing will not map to these bins that I've chosen but instead other bins that I didn't include because of low quality. 
