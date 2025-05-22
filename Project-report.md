@@ -106,10 +106,8 @@ When comparing the genes that are expressed in the hypoxic vs low oxygen environ
 
 It can also be seen that some of the genes in the bins are only expressed in one of the locations. This indicates that those genes are active in the organism either during hypoxia and not in an oxygenated environment or vice versa, that they are expressed when there is oxygen present and inactive under hypoxic circumstances. 
 
-Bin 15 is interesting since it has almost no gene expression in a hypoxic environment. However, since the bin exists for both locations, it means that the organism still survives when there is no oxygen. What is most likely though is that the organism thrives the best when there is oxygen present and is dependent on oxygen for metabolic functions.
+Bin 15 is interesting since it has almost no gene expression in a hypoxic environment. However, since the bin exists for both locations, it means that the organism still survives when there is no oxygen. What is most likely though is that the organism thrives the best when there is oxygen present and is dependent on oxygen for metabolic functions. This conclusion is probably also true for the other genes that are expressed only under aerobic circumstances.   
 
-For the genes that are only expressed when there is oxygen we can also draw the conclusion that their metabolic pathway is dependent on oxygen to function.  
+Some of the bins had genes that were expressed equally amounts in both environments. This indicates that those genes are coding for functions that are not dependent on oxygen but are critical for the survival of the organism regardless of whether it lives in an aerobic or hypoxic environment. These genes probably code for a basic cellular function such as DNA replication or something else that every organism needs. We are able to make this assumption since the organism does not regulate the expression of these genes itself but they instead remain constantly active.
 
-
-
-why did we do this - to get knowledge about what organsims there were at the two different locations. 
+Finally, there are a couple of genes in the bins that are upregulated depending on the oxygen levels.  
