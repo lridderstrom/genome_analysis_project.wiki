@@ -73,39 +73,40 @@ After all the other steps in the project down to the phylogenetic placement had 
 As can be seen when looking at the barplots, the read count for each bin was quite low with the highest being around 600 reads to one gene in bin 44. This can be explained by the fact that only a fourth of all the bins were used for further analysis due to the remaining bins having too low quality to be accounted for. Therefore, it is most likely that many of the RNA reads did not map to the bins that were chosen but would have mapped to other bins that were not in the analysis, thus leading to a lower read count over all.  
 
 ![bin_2_top20_readcounts](https://github.com/user-attachments/assets/70b2ebe2-f038-4591-8f4a-b29404dac871)
-Figure 8. 
+Figure 8. Top 20 expressed genes in bin 2 from each location.
 
 ![bin_8_top20_readcounts](https://github.com/user-attachments/assets/6daf64ac-2228-4e8c-b505-6d94e9c3e438)
-Figure 9.
+Figure 9. Top 20 expressed genes in bin 8 from each location.
 
 ![bin_13_top20_readcounts](https://github.com/user-attachments/assets/0b1a1d2f-d6af-4481-b75d-69303ba20315)
-Figure 10.
+Figure 10. Top 20 expressed genes in bin 13 from each location.
 
 ![bin_15_top20_readcounts](https://github.com/user-attachments/assets/2c1a7cb5-24ff-4d19-a3fa-dfa29bfcb8af)
-Figure 11.
+Figure 11. Top 20 expressed genes in bin 15 from each location.
 
 ![bin_17_top20_readcounts](https://github.com/user-attachments/assets/c84b0f31-deb1-4234-9a45-0da98b3d6da3)
-Figure 12.
+Figure 12. Top 20 expressed genes in bin 17 from each location.
 
 ![bin_18_top20_readcounts](https://github.com/user-attachments/assets/4c529587-2807-4f18-8c88-d83062c162cf)
-Figure 13.
+Figure 13. Top 20 expressed genes in bin 18 from each location.
 
 ![bin_22_top20_readcounts](https://github.com/user-attachments/assets/e6c7a28b-f763-4f29-9059-40bfd37a995a)
-Figure 14.
+Figure 14. Top 20 expressed genes in bin 22 from each location.
 
 ![bin_31_top20_readcounts](https://github.com/user-attachments/assets/0a1a24a9-4778-493f-8fac-b2eb07a53635)
-Figure 15.
+Figure 15. Top 20 expressed genes in bin 31 from each location.
 
 ![bin_40_top20_readcounts](https://github.com/user-attachments/assets/99239f5f-63b8-41e5-a5ec-3d6ae12c9a05)
-Figure 16.
+Figure 16. Top 20 expressed genes in bin 40 from each location.
 
 ![bin_44_top20_readcounts](https://github.com/user-attachments/assets/30e11d67-5648-41bf-9de1-29e298f163f9)
-Figure 17. 
+Figure 17. Top 20 expressed genes in bin 44 from each location.
 
-When comparing the genes that are expressed in the hypoxic vs low oxygen environments, it can be seen that some of them are highly expressed in an organism (e.g. one bin) when it is exposed to hypoxia while they remain expressed on lower levels when the same species are in an environment where oxygen is present. This indicates that the gene has an important role when it comes to the survival of the organism in a hypoxic environment. For example, the gene ....
+When comparing the genes that are expressed in the hypoxic vs low oxygen environments, it can be seen that some of them are highly expressed in an organism (e.g. one bin) when it is exposed to hypoxia while they remain expressed on lower levels when the same species are in an environment where oxygen is present. This indicates that the gene has an important role when it comes to the survival of the organism in a hypoxic environment. For example, the gene KAMEPHO_02681 in bin 2 is very active when oxygen is not present which likely means that it codes for a function that plays a big part of the survival of the organism in a hypoxic environment. 
 
 It can also be seen that some of the genes in the bins are only expressed in one of the locations. This indicates that those genes are active in the organism either during hypoxia and not in an oxygenated environment or vice versa, that they are expressed when there is oxygen present and inactive under hypoxic circumstances. 
- 
+
+Bin 15 is interesting since it has almost no gene expression in a hypoxic environment. However, since the bin exists for both locations, it means that the organism still survives when there is no oxygen. What is most likely though is that the organism thrives the best when there is oxygen present and is dependent on oxygen for metabolic functions. 
 
 
 
