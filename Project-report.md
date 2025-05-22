@@ -110,4 +110,4 @@ Bin 15 is interesting since it has almost no gene expression in a hypoxic enviro
 
 Some of the bins had genes that were expressed equally amounts in both environments. This indicates that those genes are coding for functions that are not dependent on oxygen but are critical for the survival of the organism regardless of whether it lives in an aerobic or hypoxic environment. These genes probably code for a basic cellular function such as DNA replication or something else that every organism needs. We are able to make this assumption since the organism does not regulate the expression of these genes itself but they instead remain constantly active.
 
-Finally, there are a couple of genes in the bins that are upregulated depending on the oxygen levels.  
+Finally, there were a couple of genes in the bins that were upregulated depending on the oxygen levels. This points to the organism 
