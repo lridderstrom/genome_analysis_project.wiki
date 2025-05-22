@@ -102,7 +102,9 @@ Figure 16.
 ![bin_44_top20_readcounts](https://github.com/user-attachments/assets/30e11d67-5648-41bf-9de1-29e298f163f9)
 Figure 17. 
 
-When comparing the genes that are expressed in the hypoxic vs low oxygen environments, it can be seen that some of them are highly expressed in an organism (e.g. one bin) when it is exposed to hypoxia while they remain expressed on lower levels when the same species are in an environment where oxygen is present. This indicates that the gene has an important role when it comes to the survival of the organism in a hypoxic environment. For example, the gene 
+When comparing the genes that are expressed in the hypoxic vs low oxygen environments, it can be seen that some of them are highly expressed in an organism (e.g. one bin) when it is exposed to hypoxia while they remain expressed on lower levels when the same species are in an environment where oxygen is present. This indicates that the gene has an important role when it comes to the survival of the organism in a hypoxic environment. For example, the gene ....
+
+It can also be seen that some of the genes in the bins are only expressed in one of the locations. This indicates that those genes are active in the organism either during hypoxia and not in an oxygenated environment or vice versa, that they are expressed when there is oxygen present and inactive under hypoxic circumstances. 
  
 
 
