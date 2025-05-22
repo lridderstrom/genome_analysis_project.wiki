@@ -106,7 +106,9 @@ When comparing the genes that are expressed in the hypoxic vs low oxygen environ
 
 It can also be seen that some of the genes in the bins are only expressed in one of the locations. This indicates that those genes are active in the organism either during hypoxia and not in an oxygenated environment or vice versa, that they are expressed when there is oxygen present and inactive under hypoxic circumstances. 
 
-Bin 15 is interesting since it has almost no gene expression in a hypoxic environment. However, since the bin exists for both locations, it means that the organism still survives when there is no oxygen. What is most likely though is that the organism thrives the best when there is oxygen present and is dependent on oxygen for metabolic functions. 
+Bin 15 is interesting since it has almost no gene expression in a hypoxic environment. However, since the bin exists for both locations, it means that the organism still survives when there is no oxygen. What is most likely though is that the organism thrives the best when there is oxygen present and is dependent on oxygen for metabolic functions.
+
+For the genes that are only expressed when there is oxygen we can also draw the conclusion that their metabolic pathway is dependent on oxygen to function.  
 
 
 
